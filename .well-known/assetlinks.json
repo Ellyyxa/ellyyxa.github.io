@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ellyyxa.kantin",
+        "sha256_cert_fingerprints": ["EB:69:A7:A6:45:28:A7:53:47:2A:79:F5:7F:89:F8:F3:73:7F:BD:9C:16:0A:20:E1:A8:23:ED:F3:C6:4D:40:38"]
+      }
+    }]
